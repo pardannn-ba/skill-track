@@ -7,7 +7,7 @@ import type { Session } from "@supabase/supabase-js";
 
 export type AuthSession = {
   username: string;
-  fullName: string;
+  fullName: string; 
   email?: string;
   loggedInAt: number;
 };
